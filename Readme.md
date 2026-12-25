@@ -14,6 +14,36 @@
 
 ![output](history.png)
 
+![output](pwd.png)
+
+![output](cd.png)
+
+
+![output](old.png)
+
+![output](cat.png)
+
+
+![output](chmod.png)
+
+
+![output](touch.png)
+
+
+![output](ls.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
